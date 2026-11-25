@@ -1,0 +1,65 @@
+{
+  "config": {},
+  "domains": [
+    {
+      "name": "www.sugarlandcardetailingco.shop",
+      "apexName": "sugarlandcardetailingco.shop",
+      "redirect": "sugarlandcardetailingco.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "sugarlandcardetailingco.shop",
+      "apexName": "sugarlandcardetailingco.shop",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    },
+    {
+      "name": "www.bayougloss.shop",
+      "apexName": "bayougloss.shop",
+      "redirect": "sugarlandcardetailingco.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "bayougloss.shop",
+      "apexName": "bayougloss.shop",
+      "redirect": "sugarlandcardetailingco.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/about/index.html",
+    "/assets/clean-interior.jpg",
+    "/assets/dashboard-detail.jpg",
+    "/assets/favicon.svg",
+    "/assets/hero-foam-car.jpg",
+    "/assets/interior-finish.jpg",
+    "/assets/logo-mark.svg",
+    "/assets/polish-closeup.jpg",
+    "/assets/polishing-work.jpg",
+    "/assets/wheel-detail.jpg",
+    "/assets/wheel-suds.jpg",
+    "/contact/index.html",
+    "/index.html",
+    "/llms.txt",
+    "/portfolio-components.css",
+    "/portfolio-components.js",
+    "/robots.txt",
+    "/screenshots/desktop-finish.png",
+    "/screenshots/desktop-top.png",
+    "/screenshots/tablet-finish.png",
+    "/screenshots/tablet-top.png",
+    "/script.js",
+    "/seo-pages.css",
+    "/services/exterior-car-detailing/index.html",
+    "/services/headlight-restoration/index.html",
+    "/services/index.html",
+    "/services/interior-car-detailing/index.html",
+    "/services/mobile-car-wash/index.html",
+    "/sitemap.xml",
+    "/styles.css"
+  ]
+}
