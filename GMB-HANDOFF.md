@@ -11,7 +11,7 @@ Build and launch a polished Houston car detailing website, connect the approved 
 - Primary market: Houston, Texas
 - Street address: 1514 Vickery Dr, Sugar Land, TX 77498
 - Phone: +1 832-358-3394
-- Appointment link: https://cal.com/sumitdatta/auto-detail-service
+- Appointment link: https://sugarlandcardetailingco.shop/scheduling
 - Domain: `sugarlandcardetailingco.shop`
 - Registration date: 2026-07-19
 - Expiration date: 2027-07-19
