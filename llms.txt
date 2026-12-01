@@ -1,27 +1,50 @@
-# Sugar Land Mobile Car Detailing Co Car Detailing Houston
+# Sugar Land Mobile Car Detailing Co
+> Appointment-based mobile car detailing in Sugar Land, Texas: interior and exterior detailing, mobile car wash and headlight restoration, with flat rates.
 
-> Appointment-based mobile car detailing in Sugar Land, Texas.
-
-## Primary pages
-- [Homepage](https://sugarlandcardetailingco.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://sugarlandcardetailingco.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://sugarlandcardetailingco.shop/#local-detailing): How mobile detailing works in Sugar Land.
-
-## Verified business facts
-- Business name: Sugar Land Mobile Car Detailing Co Car Detailing Houston
-- Primary service area: Sugar Land, Texas
+## Business facts
+- Business name: Sugar Land Mobile Car Detailing Co
+- Address: 1514 Vickery Dr, Sugar Land, TX 77498
 - Telephone: +1 832-358-3394
-- Service: Appointment-based mobile car detailing
+- Service area: Sugar Land, TX (Telfair, Riverstone, Sugar Land Town Square)
+- Prices: Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://sugarlandcardetailingco.shop/scheduling
-- Google review profile: https://g.page/r/CcWJlc7ioB5GEBM/review
+- Google profile and reviews: https://www.google.com/maps?cid=5052652727945234885
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://sugarlandcardetailingco.shop/services/)
-- [Interior Car Detailing](https://sugarlandcardetailingco.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://sugarlandcardetailingco.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://sugarlandcardetailingco.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://sugarlandcardetailingco.shop/services/headlight-restoration/)
-- [About](https://sugarlandcardetailingco.shop/about/)
-- [Contact](https://sugarlandcardetailingco.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://sugarlandcardetailingco.shop/)
+- [Services](https://sugarlandcardetailingco.shop/services/): all services and flat rates
+- [Locations](https://sugarlandcardetailingco.shop/locations/): where we work
+- [FAQ](https://sugarlandcardetailingco.shop/faq/)
+- [Reviews](https://sugarlandcardetailingco.shop/reviews/)
+- [Gallery](https://sugarlandcardetailingco.shop/gallery/)
+- [About](https://sugarlandcardetailingco.shop/about/) and [Contact](https://sugarlandcardetailingco.shop/contact/)
+
+## Services
+- [Interior Car Detailing](https://sugarlandcardetailingco.shop/services/interior-car-detailing/): Basic Detail $200 and Premium Detail $250 for cabins, seats, carpets and glass
+- [Exterior Car Detailing](https://sugarlandcardetailingco.shop/services/exterior-car-detailing/): Hand wash, rim detailing, tire shine, door jambs and spot-free hand dry from $50
+- [Mobile Car Wash](https://sugarlandcardetailingco.shop/services/mobile-car-wash/): Hand wash at your driveway, office or apartment parking space
+- [Headlight Restoration](https://sugarlandcardetailingco.shop/services/headlight-restoration/): Outer-lens polishing for hazy and yellowed headlights
+
+## Locations
+- [Telfair](https://sugarlandcardetailingco.shop/locations/telfair-sugar-land-tx/): Telfair, Sugar Land: driveway and garage-apron detailing in a master-planned community
+- [Riverstone](https://sugarlandcardetailingco.shop/locations/riverstone-sugar-land-tx/): Riverstone, Sugar Land: mobile detailing for newer homes and busy commuter households
+- [Sugar Land Town Square](https://sugarlandcardetailingco.shop/locations/sugar-land-town-square-tx/): Town Square, Sugar Land: detailing for downtown residents, offices and garage parking
+
+## Services by area
+- [Interior Car Detailing in Telfair](https://sugarlandcardetailingco.shop/locations/telfair-sugar-land-tx/interior-car-detailing-telfair/)
+- [Exterior Car Detailing in Telfair](https://sugarlandcardetailingco.shop/locations/telfair-sugar-land-tx/exterior-car-detailing-telfair/)
+- [Mobile Car Wash in Telfair](https://sugarlandcardetailingco.shop/locations/telfair-sugar-land-tx/mobile-car-wash-telfair/)
+- [Headlight Restoration in Telfair](https://sugarlandcardetailingco.shop/locations/telfair-sugar-land-tx/headlight-restoration-telfair/)
+- [Interior Car Detailing in Riverstone](https://sugarlandcardetailingco.shop/locations/riverstone-sugar-land-tx/interior-car-detailing-riverstone/)
+- [Exterior Car Detailing in Riverstone](https://sugarlandcardetailingco.shop/locations/riverstone-sugar-land-tx/exterior-car-detailing-riverstone/)
+- [Mobile Car Wash in Riverstone](https://sugarlandcardetailingco.shop/locations/riverstone-sugar-land-tx/mobile-car-wash-riverstone/)
+- [Headlight Restoration in Riverstone](https://sugarlandcardetailingco.shop/locations/riverstone-sugar-land-tx/headlight-restoration-riverstone/)
+- [Interior Car Detailing in Sugar Land Town Square](https://sugarlandcardetailingco.shop/locations/sugar-land-town-square-tx/interior-car-detailing-town-square/)
+- [Exterior Car Detailing in Sugar Land Town Square](https://sugarlandcardetailingco.shop/locations/sugar-land-town-square-tx/exterior-car-detailing-town-square/)
+- [Mobile Car Wash in Sugar Land Town Square](https://sugarlandcardetailingco.shop/locations/sugar-land-town-square-tx/mobile-car-wash-town-square/)
+- [Headlight Restoration in Sugar Land Town Square](https://sugarlandcardetailingco.shop/locations/sugar-land-town-square-tx/headlight-restoration-town-square/)
+
+## Guides
+- [Why your Sugar Land car smells musty, and what fixes it](https://sugarlandcardetailingco.shop/blog/why-your-sugar-land-car-smells-musty-and-what-fixes-it/): A musty car in Sugar Land usually means trapped moisture. Learn the common causes, quick fixes you can do today and when steam cleaning and extraction are worth it.
+- [What a $200 car detail covers, and what the extras add](https://sugarlandcardetailingco.shop/blog/what-a-200-dollar-car-detail-covers/): A guide to flat-rate car detailing in Sugar Land: what the $200 Basic Detail, the $250 Premium Detail and the $50 exterior wash include, and which one fits.
+- [Headlight haze: when to polish and when to replace](https://sugarlandcardetailingco.shop/blog/headlight-haze-polish-or-replace/): Cloudy or yellow headlights? Learn what causes lens haze in Sugar Land, how polishing helps, and the signs that mean a lens or housing needs replacing instead.

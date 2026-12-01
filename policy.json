@@ -1,5 +1,46 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.sugarlandcardetailingco.shop",
@@ -31,6 +72,7 @@
     }
   ],
   "files": [
+    "/858f001c97ff8263ab0b64b319cd297f.txt",
     "/about/index.html",
     "/assets/clean-interior.jpg",
     "/assets/dashboard-detail.jpg",
@@ -40,18 +82,62 @@
     "/assets/logo-mark.svg",
     "/assets/polish-closeup.jpg",
     "/assets/polishing-work.jpg",
+    "/assets/seo/slco-clean-interior-1000.webp",
+    "/assets/seo/slco-clean-interior-800.webp",
+    "/assets/seo/slco-clean-interior-900.webp",
+    "/assets/seo/slco-dashboard-detail-1000.webp",
+    "/assets/seo/slco-dashboard-detail-800.webp",
+    "/assets/seo/slco-dashboard-detail-900.webp",
+    "/assets/seo/slco-hero-foam-car-1000.webp",
+    "/assets/seo/slco-hero-foam-car-800.webp",
+    "/assets/seo/slco-hero-foam-car-900.webp",
+    "/assets/seo/slco-interior-finish-1000.webp",
+    "/assets/seo/slco-interior-finish-800.webp",
+    "/assets/seo/slco-interior-finish-900.webp",
+    "/assets/seo/slco-polish-closeup-1000.webp",
+    "/assets/seo/slco-polish-closeup-800.webp",
+    "/assets/seo/slco-polish-closeup-900.webp",
+    "/assets/seo/slco-polishing-work-1000.webp",
+    "/assets/seo/slco-polishing-work-800.webp",
+    "/assets/seo/slco-polishing-work-900.webp",
+    "/assets/seo/slco-wheel-detail-1000.webp",
+    "/assets/seo/slco-wheel-detail-800.webp",
+    "/assets/seo/slco-wheel-detail-900.webp",
+    "/assets/seo/slco-wheel-suds-1000.webp",
+    "/assets/seo/slco-wheel-suds-800.webp",
+    "/assets/seo/slco-wheel-suds-900.webp",
     "/assets/wheel-detail.jpg",
     "/assets/wheel-suds.jpg",
+    "/blog/headlight-haze-polish-or-replace/index.html",
+    "/blog/index.html",
+    "/blog/what-a-200-dollar-car-detail-covers/index.html",
+    "/blog/why-your-sugar-land-car-smells-musty-and-what-fixes-it/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/index.html",
+    "/locations/riverstone-sugar-land-tx/exterior-car-detailing-riverstone/index.html",
+    "/locations/riverstone-sugar-land-tx/headlight-restoration-riverstone/index.html",
+    "/locations/riverstone-sugar-land-tx/index.html",
+    "/locations/riverstone-sugar-land-tx/interior-car-detailing-riverstone/index.html",
+    "/locations/riverstone-sugar-land-tx/mobile-car-wash-riverstone/index.html",
+    "/locations/sugar-land-town-square-tx/exterior-car-detailing-town-square/index.html",
+    "/locations/sugar-land-town-square-tx/headlight-restoration-town-square/index.html",
+    "/locations/sugar-land-town-square-tx/index.html",
+    "/locations/sugar-land-town-square-tx/interior-car-detailing-town-square/index.html",
+    "/locations/sugar-land-town-square-tx/mobile-car-wash-town-square/index.html",
+    "/locations/telfair-sugar-land-tx/exterior-car-detailing-telfair/index.html",
+    "/locations/telfair-sugar-land-tx/headlight-restoration-telfair/index.html",
+    "/locations/telfair-sugar-land-tx/index.html",
+    "/locations/telfair-sugar-land-tx/interior-car-detailing-telfair/index.html",
+    "/locations/telfair-sugar-land-tx/mobile-car-wash-telfair/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/privacy-policy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/screenshots/desktop-finish.png",
-    "/screenshots/desktop-top.png",
-    "/screenshots/tablet-finish.png",
-    "/screenshots/tablet-top.png",
     "/script.js",
     "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
@@ -59,6 +145,7 @@
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
     "/styles.css"
   ]
